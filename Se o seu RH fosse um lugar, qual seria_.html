@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Se o seu RH fosse um lugar, qual seria?</title>
+<meta name="claude:search" content="Quiz leve de cinco perguntas para profissionais de RH descobrirem que lugar o seu RH seria: canteiro de obras, ateliê, biblioteca ou praça. No fim a pessoa baixa um cartão para compartilhar nos stories. Visual escuro com coral, da marca Arquitetura de Gente.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#130820;--co:#ff6a55;--tx:#fff;--mu:#d9d3e3;--ln:#4a3a5e}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 18px/1.45 Montserrat,system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
+.w{max-width:560px;margin:0 auto;padding:28px 22px 90px;position:relative;z-index:1}
+.tag{font-weight:800;font-size:13px}.tag span{color:var(--co)}
+.k{font-weight:700;font-size:12px;letter-spacing:.3em;color:var(--co);margin:48px 0 14px}
+h1{font:800 clamp(38px,11vw,58px)/1.02 Montserrat;margin:0 0 18px}
+h1 em{font-style:normal;background:linear-gradient(90deg,#ff8a3d,#ff4a45,#ff5a7a);-webkit-background-clip:text;background-clip:text;color:transparent}
+p{margin:0 0 18px;color:var(--mu)}
+input{width:100%;background:transparent;border:2px solid var(--ln);border-radius:16px;padding:16px 18px;color:#fff;font:500 17px Montserrat;margin:6px 0 22px}
+.b{display:block;width:100%;text-align:left;background:transparent;color:#fff;border:2px solid var(--ln);border-radius:18px;padding:18px 20px;margin:0 0 12px;font:500 17px/1.35 Montserrat;cursor:pointer}
+.b:hover,.b:focus-visible{border-color:var(--co);outline:none}
+.go{background:#fff;color:#130820;border:0;border-radius:60px;padding:18px 32px;font:800 15px Montserrat;letter-spacing:.2em;cursor:pointer;width:auto}
+.go.s{background:transparent;color:#fff;border:2px solid var(--ln)}
+.bar{height:5px;background:var(--ln);border-radius:5px;margin:30px 0 8px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#ff8a3d,#ff4a45);border-radius:5px;transition:width .4s}
+.n{font-size:13px;letter-spacing:.2em;color:var(--mu)}
+.q{font:800 clamp(28px,8vw,38px)/1.1 Montserrat;margin:26px 0 24px}
+#pv{width:100%;max-width:320px;display:block;margin:6px auto 22px;border-radius:18px;border:1px solid var(--ln)}
+.r{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:22px}
+.sm{font-size:14px;color:var(--mu);text-align:center}
+.sm a{color:var(--co)}
+svg.wv{position:fixed;left:0;bottom:0;width:100%;height:240px;z-index:0;pointer-events:none}
+svg.wv path{animation:fl 9s ease-in-out infinite alternate}svg.wv path:nth-child(2){animation-delay:-3s}svg.wv path:nth-child(3){animation-delay:-6s}
+@keyframes fl{to{transform:translateY(-22px)}}
+@media (prefers-reduced-motion:reduce){svg.wv path{animation:none}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<svg class="wv" aria-hidden="true" viewBox="0 0 1000 240" preserveAspectRatio="none" fill="none"><defs><linearGradient id="g"><stop offset="0" stop-color="#ff9a4a"/><stop offset=".5" stop-color="#ff4a45"/><stop offset="1" stop-color="#ff6384"/></linearGradient></defs><path d="M0 150C150 90 250 210 400 150S650 90 800 150 950 200 1000 140" stroke="url(#g)" stroke-width="3" stroke-opacity=".9"/><path d="M0 178C150 118 250 238 400 178S650 118 800 178 950 228 1000 168" stroke="url(#g)" stroke-width="3" stroke-opacity=".5"/><path d="M0 206C150 146 250 266 400 206S650 146 800 206 950 256 1000 196" stroke="url(#g)" stroke-width="3" stroke-opacity=".25"/></svg>
+<main class="w">
+<div class="tag">WORKBOOK<span>PROFISSIONAL</span></div>
+<section id="s0">
+<div class="k">QUIZ · 5 PERGUNTAS</div>
+<h1>Se o seu RH fosse <em>um lugar,</em> qual seria?</h1>
+<p>Sem certo ou errado. Responda pensando na rotina da sua área e receba um cartão para compartilhar.</p>
+<label for="nm" class="n">SEU NOME (OPCIONAL)</label>
+<input id="nm" maxlength="28" placeholder="Para aparecer no cartão" autocomplete="given-name">
+<button class="b go" id="st" style="width:auto">COMEÇAR</button>
+</section>
+<section id="s1" hidden>
+<div class="bar"><i id="pb"></i></div><div class="n" id="pn"></div>
+<div class="q" id="qq"></div><div id="oo"></div>
+</section>
+<section id="s2" hidden>
+<div class="k">O SEU RH É UM(A)</div>
+<h1 id="rt"></h1><p id="rf"></p><p id="rp" style="color:#fff"></p>
+<img id="pv" alt="Cartão com o seu resultado">
+<div class="r"><button class="b go" id="dl" style="width:auto">BAIXAR CARTÃO</button><button class="b go s" id="rd" style="width:auto">REFAZER</button></div>
+<div class="sm" id="ms">Publique nos stories e marque <a href="https://www.instagram.com/arquiteturadegente" target="_blank" rel="noopener">@arquiteturadegente</a>.</div>
+</section>
+</main>
+<script>
+const Q=[["Como é a sua manhã típica no RH?","Várias frentes abertas ao mesmo tempo.","Uma ideia nova pedindo para sair do papel.","Rotinas bem anotadas, cada coisa no seu lugar.","Conversas, gente passando e portas abertas."],
+["Quando surge um problema, o que o seu time faz primeiro?","Arregaça as mangas e resolve.","Imagina uma solução diferente.","Procura o que já foi decidido antes.","Reúne todo mundo para conversar."],
+["Como as novidades chegam ao seu RH?","De repente, e todas pedem pressa.","Brotam de ideias e experimentos.","Passam por análise antes de começar.","Surgem das conversas com o time."],
+["O que as pessoas mais elogiam na sua área?","A velocidade para entregar.","O jeito criativo de fazer.","A confiança e o cuidado com os detalhes.","O acolhimento e a escuta."],
+["O que o seu RH mais deseja para o próximo ano?","Mais tempo para respirar.","Mais espaço para criar.","Mais clareza para decidir.","Mais caminhos para as pessoas crescerem."]];
+const P=[{n:"Canteiro de obras",f:"Abre várias frentes ao mesmo tempo, resolve o urgente na hora e entrega rápido, mesmo sem tempo de respirar.",p:"Falta só uma planta para tudo se encaixar."},
+{n:"Ateliê",f:"Testa ideias novas, inventa dinâmicas e adapta cada ação ao jeito da equipe, com um olhar artesanal para as pessoas.",p:"Cada peça é única. E se existisse um desenho que conectasse todas?"},
+{n:"Biblioteca",f:"Registra, documenta e organiza. Guarda cada decisão, acompanha os processos com cuidado e sabe onde encontrar tudo.",p:"E se todo esse saber circulasse pela empresa inteira?"},
+{n:"Praça",f:"Escuta as pessoas, promove encontros, aproxima lideranças e equipes e mantém a porta aberta para quem precisa conversar.",p:"Há muita conexão acontecendo. Que caminhos o seu RH poderia desenhar a partir dela?"}];
+const $=i=>document.getElementById(i);let A=[],cur=0,nome="",cv=null;
+function show(i){["s0","s1","s2"].forEach((s,k)=>$(s).hidden=k!==i);scrollTo(0,0)}
+function ask(){const q=Q[cur];$("qq").textContent=q[0];$("pn").textContent=`PERGUNTA ${cur+1} DE 5`;$("pb").style.width=(cur/5*100)+"%";const o=$("oo");o.textContent="";
+q.slice(1).forEach((t,k)=>{const b=document.createElement("button");b.className="b";b.textContent=t;b.onclick=()=>{A.push(k);cur++;cur<5?ask():fim()};o.appendChild(b)})}
+$("st").onclick=()=>{nome=$("nm").value.trim();A=[];cur=0;show(1);ask()};
+$("rd").onclick=()=>{show(0)};
+function wrap(c,t,x,y,mw,lh){let l="",r=[];t.split(" ").forEach(w=>{const s=l?l+" "+w:w;if(c.measureText(s).width>mw&&l){r.push(l);l=w}else l=s});r.push(l);r.forEach((s,i)=>c.fillText(s,x,y+i*lh));return y+r.length*lh}
+function lines(c,t,mw){let l="",n=1,m=0;t.split(" ").forEach(w=>{const s=l?l+" "+w:w;if(c.measureText(s).width>mw&&l){n++;l=w}else l=s;m=Math.max(m,c.measureText(l).width)});return[n,m]}
+async function draw(p,logo){await document.fonts.load("800 100px Montserrat");await document.fonts.load("500 30px Montserrat");
+const c=document.createElement("canvas");c.width=1080;c.height=1920;const x=c.getContext("2d");x.fillStyle="#130820";x.fillRect(0,0,1080,1920);
+const g=x.createLinearGradient(0,0,1080,0);g.addColorStop(0,"#ff9a4a");g.addColorStop(.5,"#ff4a45");g.addColorStop(1,"#ff6384");
+x.globalAlpha=.2;x.fillStyle=g;x.beginPath();x.arc(900,420,330,0,7);x.fill();x.beginPath();x.arc(120,1500,300,0,7);x.fill();x.globalAlpha=1;
+x.strokeStyle=g;x.lineWidth=2.5;x.globalAlpha=.4;[[540,980,420],[540,820,300]].forEach(a=>{x.beginPath();x.arc(a[0],a[1],a[2],0,7);x.stroke()});x.globalAlpha=1;
+[[0,.95],[26,.5],[52,.25]].forEach(a=>{x.globalAlpha=a[1];x.lineWidth=4;x.beginPath();x.moveTo(0,1680+a[0]);x.bezierCurveTo(250,1600+a[0],400,1800+a[0],620,1700+a[0]);x.bezierCurveTo(800,1620+a[0],920,1760+a[0],1080,1680+a[0]);x.stroke()});x.globalAlpha=1;
+x.textBaseline="top";x.font="800 22px Montserrat";x.fillStyle="#fff";x.fillText("WORKBOOK",80,230);x.fillStyle="#ff6a55";x.fillText("PROFISSIONAL",80+x.measureText("WORKBOOK").width,230);
+x.font="700 26px Montserrat";x.letterSpacing="7px";x.fillStyle="#ff6a55";x.fillText("SE O MEU RH FOSSE UM LUGAR,",80,470);x.fillText("SERIA:",80,512);x.letterSpacing="0px";
+let s=170;for(;s>80;s-=6){x.font=`800 ${s}px Montserrat`;const r=lines(x,p.n,920);if(r[0]<=2&&r[1]<=920)break}
+x.font=`800 ${s}px Montserrat`;const tw=Math.min(920,x.measureText(p.n).width);const gg=x.createLinearGradient(80,0,80+tw,0);gg.addColorStop(0,"#ff8a3d");gg.addColorStop(.5,"#ff4a45");gg.addColorStop(1,"#ff5a7a");x.fillStyle=gg;
+let y=wrap(x,p.n,80,590,920,s*1.02)+34;
+x.font="500 42px Montserrat";x.fillStyle="#fff";y=wrap(x,p.f,80,y,920,58)+26;
+x.font="700 24px Montserrat";x.letterSpacing="6px";x.fillStyle="#ff6a55";x.fillText("PARA PENSAR",80,y);x.letterSpacing="0px";y+=48;
+x.font="500 38px Montserrat";x.fillStyle="#d9d3e3";y=wrap(x,p.p,80,y,920,54);
+if(nome){x.font="500 28px Montserrat";x.fillStyle="#fff";x.fillText("RH de "+nome,80,Math.min(y+40,1290))}
+x.font="500 26px Montserrat";x.fillStyle="#fff";x.fillText("Faça o seu  ·  @arquiteturadegente",80,1500);
+if(logo){x.drawImage(logo,820,1330,180,Math.round(180*logo.naturalHeight/logo.naturalWidth))}
+return c}
+async function fim(){const k=[0,0,0,0];A.forEach(a=>k[a]++);const m=Math.max(...k);let w=0;for(let i=A.length-1;i>=0;i--){if(k[A[i]]===m){w=A[i];break}}
+const p=P[w];$("rt").textContent=p.n+".";$("rf").textContent=p.f;$("rp").textContent=p.p;show(2);$("pb").style.width="100%";
+let lg=null;try{lg=new Image();lg.src="/_blob/0bba75c3d2303139d183a7c44585b039";await lg.decode()}catch(e){lg=null}
+try{cv=await draw(p,lg);$("pv").src=cv.toDataURL("image/png")}catch(e){cv=await draw(p,null);$("pv").src=cv.toDataURL("image/png")}
+$("dl").onclick=async()=>{try{const d=await claude.use("downloads");if(!d){$("ms").textContent="Toque e segure no cartão para salvar a imagem.";return}
+let b;try{b=await new Promise(r=>cv.toBlob(r,"image/png"))}catch(e){cv=await draw(p,null);b=await new Promise(r=>cv.toBlob(r,"image/png"))}
+await d.save({filename:"meu-rh-como-lugar.png",data:b})}catch(e){$("ms").textContent="Não foi possível baixar. Toque e segure no cartão para salvar a imagem."}}}
+</script>
+</body>
+</html>
